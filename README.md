@@ -11,3 +11,5 @@ sur le même créneau, ni au-delà de sa capacité.
 ## Lancer
 
     java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
+
+Test du cache Maven
